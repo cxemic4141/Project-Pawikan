@@ -2,10 +2,11 @@
 <html>
 <head>
     <link rel="stylesheet" href="style.css">
-    <title>Project Pawikan</title>
+    <title>PawikanWeb</title>
 </head>
 
 <body>
+    <meta name="viewport" content="overflow-x:hidden;">
     <nav id = "NavigationBar">
         <img src = "Media/Logo.png" id = "Logo">
         <ul id = "NavigationButtons">
@@ -16,14 +17,13 @@
             <a href="turtlebio.html"> <li>Turtle Biology</li></a>
         </ul>
     </nav>
-
-
     <img src = "" class = "BG_turtle">
 
 
     <img src = "Media/turtles1.jpg" id = "banner">
 
-
+    <div id = "DisclaimerContainer">
+    </div>
     <div id = "MainDiv">
         <div id = "TextBox">
             <h1>Welcome!</h1>
@@ -111,6 +111,20 @@
         </div>
     </div>
 <script src="Main.js" defer></script>
+
+<script>function isMobile(){
+  return navigator.maxTouchPoints>0;
+}
+console.log("working")
+if (isMobile() == false){
+  console.log("hi")
+  disclaimer = document.createElement("h1")
+  disclaimer.textContent = "DISCLAIMER: This website does not fully support mobile devices, try it on a PC for the best experience!"
+  disclaimer.style.color = "#87d3ff"
+  document.getElementById("DisclaimerContainer").appendChild(disclaimer)
+
+}
+</script>
 
 </body>
 </html>
